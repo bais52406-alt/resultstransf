@@ -1,0 +1,645 @@
+{
+  "input_root": "/root/agent-skill-calibration/output/method-v1-h200-full",
+  "inputs": [
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/wandb/wandb/offline-run-20261120_190118-lemh4z9k/run-lemh4z9k.wandb",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/wandb/wandb/offline-run-20261120_190136-lemh4z9k/run-lemh4z9k.wandb",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/wandb/wandb/offline-run-20261120_223326-kef6e41x/run-kef6e41x.wandb",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/wandb/wandb/offline-run-20261120_223346-kef6e41x/run-kef6e41x.wandb",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/wandb/wandb/offline-run-20261120_223542-kef6e41x/run-kef6e41x.wandb",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/wandb/wandb/offline-run-20261121_061439-nwqk778e/run-nwqk778e.wandb",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/wandb/wandb/offline-run-20261121_061457-nwqk778e/run-nwqk778e.wandb",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/wandb/wandb/offline-run-20261121_061815-xxw74bm4/run-xxw74bm4.wandb",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/wandb/wandb/offline-run-20261121_061833-xxw74bm4/run-xxw74bm4.wandb",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/wandb/wandb/offline-run-20261121_062013-xxw74bm4/run-xxw74bm4.wandb",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/wandb/wandb/offline-run-20261121_063637-7qn2e7ko/run-7qn2e7ko.wandb",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/wandb/wandb/offline-run-20261121_063655-7qn2e7ko/run-7qn2e7ko.wandb",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/wandb/wandb/offline-run-20261121_063839-7qn2e7ko/run-7qn2e7ko.wandb",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/0.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/1.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/10.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/100.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/101.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/102.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/103.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/104.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/105.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/106.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/107.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/108.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/109.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/11.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/110.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/111.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/112.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/113.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/114.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/115.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/116.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/117.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/118.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/119.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/12.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/120.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/121.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/122.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/123.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/124.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/125.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/126.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/127.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/128.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/129.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/13.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/130.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/131.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/132.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/133.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/134.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/135.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/136.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/137.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/138.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/139.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/14.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/140.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/141.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/142.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/143.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/144.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/145.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/146.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/147.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/148.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/149.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/15.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/150.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/151.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/152.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/153.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/154.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/155.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/156.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/157.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/158.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/159.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/16.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/160.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/161.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/162.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/163.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/164.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/165.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/166.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/167.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/168.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/169.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/17.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/170.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/171.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/172.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/173.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/174.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/175.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/176.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/177.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/178.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/179.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/18.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/180.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/181.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/182.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/183.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/184.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/185.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/186.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/187.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/188.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/189.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/19.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/190.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/191.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/192.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/193.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/194.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/195.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/196.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/197.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/198.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/199.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/2.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/20.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/21.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/22.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/23.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/24.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/25.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/26.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/27.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/28.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/29.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/3.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/30.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/31.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/32.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/33.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/34.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/35.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/36.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/37.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/38.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/39.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/4.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/40.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/41.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/42.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/43.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/44.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/45.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/46.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/47.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/48.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/49.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/5.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/50.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/51.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/52.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/53.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/54.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/55.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/56.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/57.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/58.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/59.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/6.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/60.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/61.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/62.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/63.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/64.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/65.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/66.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/67.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/68.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/69.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/7.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/70.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/71.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/72.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/73.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/74.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/75.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/76.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/77.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/78.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/79.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/8.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/80.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/81.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/82.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/83.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/84.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/85.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/86.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/87.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/88.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/89.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/9.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/90.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/91.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/92.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/93.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/94.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/95.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/96.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/97.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/98.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/99.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/eval_124.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/eval_149.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/eval_174.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/eval_199.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/eval_24.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/eval_49.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/eval_74.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/runs/mind2web/method-v1-h200-full/rollout_data/eval_99.pt",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/checkpoints/mind2web/method-v1-h200-full/method_bank/24.json",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/checkpoints/mind2web/method-v1-h200-full/method_bank/49.json",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/checkpoints/mind2web/method-v1-h200-full/method_bank/74.json",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/checkpoints/mind2web/method-v1-h200-full/method_bank/99.json",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/checkpoints/mind2web/method-v1-h200-full/method_bank/124.json",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/checkpoints/mind2web/method-v1-h200-full/method_bank/149.json",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/checkpoints/mind2web/method-v1-h200-full/method_bank/174.json",
+    "/root/agent-skill-calibration/output/method-v1-h200-full/checkpoints/mind2web/method-v1-h200-full/method_bank/199.json"
+  ],
+  "code_reference": "method_v1_mind2web adc277f (local checkout may contain later commits)",
+  "round_mapping": "rollout/eval ID is zero-based; completed training rounds = ID + 1; eval follows training for that ID",
+  "definitions": {
+    "action_accuracy": "sum correct steps / sum generated steps; zero when no steps, matching logger",
+    "task_success_rate": "per unique annotation/source task, maximum won over samples, mean",
+    "skill_coverage": "fraction of samples with nonempty method_skill_before among those with field",
+    "snapshot_evidence_correct_steps_proxy": "sum of saved task rewards for description Source UUIDs available in the snapshot; latest trajectory proxy, not original skill-generation evidence",
+    "workflow_steps": "numbered or bulleted top-level-looking lines in Workflow section; heuristic",
+    "hardcoded_ref": "ref=eN, [eN], or explicit action/element followed by eN in Workflow/Decision Rules",
+    "duplicate_wandb_rounds": "latest record timestamp wins, consistent with resumed rollout files"
+  },
+  "missing_fields": {
+    "extractor_group_variance": "blank: saved sample rewards are normalized; raw candidate rewards can include format/language penalties and do not have reliably recoverable complete grouping",
+    "evidence": "description Source UUIDs are proxies; absent IDs or tasks without saved rewards cannot recover original skill-generation evidence"
+  },
+  "latest_bank": "duplicate of 199.json",
+  "read_failures": [],
+  "sample_seed": 42,
+  "samples": [
+    {
+      "cluster_id": "85",
+      "cluster_size": 3,
+      "workflow_steps": 4,
+      "has_hardcoded_ref": true,
+      "evidence_task_count": 2,
+      "evidence_ids": [
+        "130b1cd5-3e2f-4676-aea4-24ba9706171b",
+        "f8428085-905f-4190-9404-3e28fb691252"
+      ],
+      "skill": "# Skill: navigate-to-on-demand-new-releases\n\n## Workflow\n1. **Visit the on-demand page**: CLICK ref=e10\n   - Done when: ref=e10\n2. **Find new releases**: CLICK ref=e30\n   - Done when: ref=e30\n\n## Decision Rules\n- If the on-demand page cannot be accessed, ensure that the 'On Demand' link is clicked.\n\n## Output Requirements\n- List of new releases available in the on-demand section",
+      "description": "Navigate to the on-demand new releases section and list the available titles.\nCategory: on-demand-new-releases\nSource: evidence task ID 130b1cd5-3e2f-4676-aea4-24ba9706171b; evidence task ID f8428085-905f-4190-9404-3e28fb691252\nVariables: specific titles and sections\nInvariants: navigate to the on-demand section and find new releases",
+      "evidence_summary": [
+        {
+          "task_id": "130b1cd5-3e2f-4676-aea4-24ba9706171b",
+          "available": false
+        },
+        {
+          "task_id": "f8428085-905f-4190-9404-3e28fb691252",
+          "description": "Show me the newest on-demand releases.",
+          "rewards": [
+            1.0
+          ],
+          "won": false,
+          "action_summary": [
+            "Action format:",
+            "Use JSON inside <action>...</action> with one of:",
+            "<action>",
+            "</action>",
+            "Action format:",
+            "Use JSON inside <action>...</action> with one of:"
+          ]
+        }
+      ]
+    },
+    {
+      "cluster_id": "76",
+      "cluster_size": 5,
+      "workflow_steps": 4,
+      "has_hardcoded_ref": false,
+      "evidence_task_count": 2,
+      "evidence_ids": [
+        "36ab5d78-2f6b-47a6-ad88-3f6c8fdc3513",
+        "779cec8e-eef5-4de8-a42e-b449363664df"
+      ],
+      "skill": "# Skill: find-showtimes-closest-theater\n\n## Workflow\n1. **Navigate to the 'Our Theatres' or 'See A Movie' section**: CLICK\n   - Done when: link 'Our Theatres' or 'See A Movie' is accessible\n2. **Find the closest theater to the given zip code**: SELECT\n   - Done when: the closest theater is correctly identified\n\n## Decision Rules\n- If the 'Our Theatres' or 'See A Movie' section is not accessible, check if the link 'See A Movie page' or 'Our Theatres page' is present and navigate there.\n- If the closest theater is not correctly identified, ensure the correct zip code is selected and try again.\n\n## Output Requirements\n- List of movies playing today at the closest theater",
+      "description": "Find movies playing today at the closest theater to a given zip code.\nCategory: find-showtimes-closest-theater\nSource: 36ab5d78-2f6b-47a6-ad88-3f6c8fdc3513; 779cec8e-eef5-4de8-a42e-b449363664df\nVariables: zip_code\nInvariants: navigate to the 'Our Theatres' or 'See A Movie' section; find the closest theater to the given zip code",
+      "evidence_summary": [
+        {
+          "task_id": "36ab5d78-2f6b-47a6-ad88-3f6c8fdc3513",
+          "description": "Show me the movies playing today at the theater closest to zip code 10001",
+          "rewards": [
+            1.0,
+            0.0
+          ],
+          "won": false,
+          "action_summary": [
+            "Action format:",
+            "Use JSON inside <action>...</action> with one of:",
+            "<action>",
+            "</action>",
+            "Action format:",
+            "Use JSON inside <action>...</action> with one of:",
+            "<action>",
+            "</action>"
+          ]
+        },
+        {
+          "task_id": "779cec8e-eef5-4de8-a42e-b449363664df",
+          "description": "Find a theatre near 10001",
+          "rewards": [
+            1.0,
+            1.0,
+            0.0
+          ],
+          "won": false,
+          "action_summary": [
+            "Action format:",
+            "Use JSON inside <action>...</action> with one of:",
+            "<action>",
+            "</action>",
+            "Action format:",
+            "Use JSON inside <action>...</action> with one of:",
+            "<action>",
+            "</action>"
+          ]
+        }
+      ]
+    },
+    {
+      "cluster_id": "527",
+      "cluster_size": 1,
+      "workflow_steps": 2,
+      "has_hardcoded_ref": false,
+      "evidence_task_count": 1,
+      "evidence_ids": [
+        "50c13c64-4c9b-4f55-84f6-65ae443848a2"
+      ],
+      "skill": "# Skill: navigate-to-spanish-version\n\n## Workflow\n1. **Navigate to the Spanish version of the site**: CLICK\n   - Done when: The page changes to the Spanish version\n\n## Decision Rules\n- If the page does not change to the Spanish version after clicking 'Espaa', check the URL to ensure it is correct.\n- If the URL is correct and the page still does not change, there may be an issue with the site's multilingual support.\n\n## Output Requirements\n- The page is successfully navigated to the Spanish version",
+      "description": "Navigate to the Spanish version of a travel or vacation website.\nCategory: travel-vacation-search\nSource: 50c13c64-4c9b-4f55-84f6-65ae443848a2\nVariables: language_version\nInvariants: navigate to the Spanish version of the site",
+      "evidence_summary": [
+        {
+          "task_id": "50c13c64-4c9b-4f55-84f6-65ae443848a2",
+          "available": false
+        }
+      ]
+    },
+    {
+      "cluster_id": "26",
+      "cluster_size": 11,
+      "workflow_steps": 14,
+      "has_hardcoded_ref": false,
+      "evidence_task_count": 4,
+      "evidence_ids": [
+        "4a9a05f8-6c23-46c5-bb38-eec63a477475",
+        "16e81dcf-9762-4b83-be3e-60a65a15efec",
+        "3358dffd-3673-435b-bfcb-cb242a2c622c",
+        "90a0f029-c1af-4dd7-8ccd-c4c2a74e8731"
+      ],
+      "skill": "# Skill: book-flight-and-hotel-package\n\n## Workflow\n1. **Navigate to the booking page**: CLICK\n   - Done when: current_page.is_booking_page\n2. **Enter origin**: TYPE\n   - Done when: e14.value == origin\n3. **Enter destination**: TYPE\n   - Done when: e16.value == destination\n4. **Set departure date**: TYPE\n   - Done when: e18.value == departure_date\n5. **Set return date**: TYPE\n   - Done when: e20.value == return_date\n6. **Select flight and hotel package**: SELECT\n   - Done when: e22.selected_value == 'flight_and_hotel_package'\n7. **Confirm booking**: CLICK\n   - Done when: confirmation_message.is_displayed\n\n## Decision Rules\n- if not current_page.is_booking_page: raise Exception('Not on the booking page')\n- if e22.selected_value != 'flight_and_hotel_package': raise Exception('Flight and hotel package not selected together')\n- if not confirmation_message.is_displayed: raise Exception('Booking confirmation not displayed')\n\n## Output Requirements\n- confirmed_flight_and_hotel_package",
+      "description": "Book a flight and hotel package with specified dates and locations.\nCategory: flight-and-hotel-package\nSource: 4a9a05f8-6c23-46c5-bb38-eec63a477475; 16e81dcf-9762-4b83-be3e-60a65a15efec; 3358dffd-3673-435b-bfcb-cb242a2c622c; 90a0f029-c1af-4dd7-8ccd-c4c2a74e8731\nVariables: origin; destination; departure_date; return_date\nInvariants: Flight and hotel package must be booked together",
+      "evidence_summary": [
+        {
+          "task_id": "4a9a05f8-6c23-46c5-bb38-eec63a477475",
+          "description": "Find adults only, airfare included vacations in Mexico during the month of May",
+          "rewards": [
+            0.0
+          ],
+          "won": false,
+          "action_summary": [
+            "Action format:",
+            "Use JSON inside <action>...</action> with one of:",
+            "<action>",
+            "</action>"
+          ]
+        },
+        {
+          "task_id": "16e81dcf-9762-4b83-be3e-60a65a15efec",
+          "description": "Book a first class vacation travel for 2 adults from San Francisco to New york leavind on april 9 and returning on april 19",
+          "rewards": [
+            1.0,
+            1.0,
+            0.0
+          ],
+          "won": false,
+          "action_summary": [
+            "Action format:",
+            "Use JSON inside <action>...</action> with one of:",
+            "<action>",
+            "</action>",
+            "Action format:",
+            "Use JSON inside <action>...</action> with one of:",
+            "<action>",
+            "</action>"
+          ]
+        },
+        {
+          "task_id": "3358dffd-3673-435b-bfcb-cb242a2c622c",
+          "description": "Browse round-trip bus tickets from Houston to Dallas leaving on May 7th and returning a week later.",
+          "rewards": [
+            1.0,
+            0.0
+          ],
+          "won": false,
+          "action_summary": [
+            "Action format:",
+            "Use JSON inside <action>...</action> with one of:",
+            "<action>",
+            "</action>",
+            "Action format:",
+            "Use JSON inside <action>...</action> with one of:",
+            "<action> {\"op\": \"CLICK\", \"ref\": \"e28\"} </action>"
+          ]
+        },
+        {
+          "task_id": "90a0f029-c1af-4dd7-8ccd-c4c2a74e8731",
+          "description": "Find a basic economy flight + hotel for an award travel from las vegas to san francisco leaving and returning on any date on april for 1 traveler and one room",
+          "rewards": [
+            1.0,
+            0.0
+          ],
+          "won": false,
+          "action_summary": [
+            "Action format:",
+            "Use JSON inside <action>...</action> with one of:",
+            "<action>",
+            "</action>",
+            "Action format:",
+            "Use JSON inside <action>...</action> with one of:",
+            "<action>",
+            "</action>"
+          ]
+        }
+      ]
+    },
+    {
+      "cluster_id": "262",
+      "cluster_size": 2,
+      "workflow_steps": 2,
+      "has_hardcoded_ref": true,
+      "evidence_task_count": 1,
+      "evidence_ids": [
+        "0cbdfafd-822f-4f61-bb57-05fc146752ce"
+      ],
+      "skill": "# Skill: check-toll-rates\n\n## Workflow\n1. **Navigate to the 'Bridges & Tunnels' section**: CLICK {ref: 'e34'}\n   - Done when: The page content changes to reflect the 'Bridges & Tunnels' section\n\n## Decision Rules\n- Ensure the 'Bridges & Tunnels' section is correctly selected by checking if the page title or header changes to 'Bridges & Tunnels'\n\n## Output Requirements\n- Extract and display the car toll rates for the specified bridge or tunnel",
+      "description": "Check the car toll rates for specified bridges and tunnels on a website.\nCategory: check-toll-rates\nSource: 0cbdfafd-822f-4f61-bb57-05fc146752ce\nVariables: bridge_or_tunnel_name\nInvariants: Navigating to the 'Bridges & Tunnels' section",
+      "evidence_summary": [
+        {
+          "task_id": "0cbdfafd-822f-4f61-bb57-05fc146752ce",
+          "description": "check car toll rate for bridges and tunnels",
+          "rewards": [
+            0.0
+          ],
+          "won": false,
+          "action_summary": []
+        }
+      ]
+    },
+    {
+      "cluster_id": "92",
+      "cluster_size": 4,
+      "workflow_steps": 6,
+      "has_hardcoded_ref": true,
+      "evidence_task_count": 0,
+      "evidence_ids": [],
+      "skill": "# Skill: find-certified-fresh-movies-by-audience-score\n\n## Workflow\n1. **Navigate to the movies in theaters section**: CLICK {ref: 'e37'}\n   - Done when: Verify that the page is the movies in theaters section\n2. **Filter movies to be certified fresh by both audience and Rotten Tomatoes**: SELECT {ref: 'e105'}\n   - Done when: Verify that the Tomatometer filter is applied\n3. **Optionally sort movies by highest audience score**: SELECT {ref: 'e104'}\n   - Done when: Verify that the page is sorted by audience score\n\n## Decision Rules\n- If the page is not the movies in theaters section, retry clicking the correct link.\n- If the Tomatometer filter is not applied, ensure the correct tab or filter is selected.\n- If sorting by audience score is not needed, skip this step.\n\n## Output Requirements\n- List of certified fresh movies in theaters sorted by highest audience score",
+      "description": "Find movies in theaters that are certified fresh and optionally sort by highest audience score.\nCategory: find-certified-fresh-movies\nSource: evidence task 1; evidence task 2\nVariables: genre; rating\nInvariants: site is a movie theater website; target movies are in theaters",
+      "evidence_summary": []
+    },
+    {
+      "cluster_id": "277",
+      "cluster_size": 2,
+      "workflow_steps": 4,
+      "has_hardcoded_ref": false,
+      "evidence_task_count": 1,
+      "evidence_ids": [
+        "22509b64-b643-44ec-b486-9828e686303c"
+      ],
+      "skill": "# Skill: view-feature-fare-page\n\n## Workflow\n1. **Visit the Food & Drinks page**: CLICK {'ref': 'e9'}\n   - Done when: The page navigates to the Food & Drinks page\n2. **Navigate to the Feature Fare page**: CLICK {'ref': 'e42'}\n   - Done when: The page navigates to the Feature Fare page\n\n## Output Requirements\n- The user is on the Feature Fare page with the full menu",
+      "description": "Navigate to the Feature Fare page for the AMC Dine-In menu.\nCategory: view-amc-dine-in-menu\nSource: 22509b64-b643-44ec-b486-9828e686303c\nVariables: (none specified)\nInvariants: user is on the AMC website",
+      "evidence_summary": [
+        {
+          "task_id": "22509b64-b643-44ec-b486-9828e686303c",
+          "description": "View the full menu for AMC Dine-In",
+          "rewards": [
+            1.0,
+            0.0
+          ],
+          "won": false,
+          "action_summary": [
+            "Action format:",
+            "Use JSON inside <action>...</action> with one of:",
+            "<action>",
+            "</action>",
+            "Action format:",
+            "Use JSON inside <action>...</action> with one of:",
+            "<action>",
+            "</action>"
+          ]
+        }
+      ]
+    },
+    {
+      "cluster_id": "363",
+      "cluster_size": 2,
+      "workflow_steps": 2,
+      "has_hardcoded_ref": false,
+      "evidence_task_count": 1,
+      "evidence_ids": [
+        "b7003092-3e6e-4fac-9867-083cac064f89"
+      ],
+      "skill": "# Skill: navigate-to-jetblue-careers\n\n## Workflow\n1. **Navigate to JetBlue's careers section**: CLICK\n   - Done when: The page title or URL indicates the careers section of JetBlue's website\n\n## Decision Rules\n- If the careers section is not found, ensure the correct link is clicked.\n\n## Output Requirements\n- The user should be on JetBlue's careers section",
+      "description": "Navigate to JetBlue's careers section and find job openings in New York.\nCategory: find-jetblue-career-openings\nSource: b7003092-3e6e-4fac-9867-083cac064f89\nVariables: location\nInvariants: navigate to JetBlue's careers section",
+      "evidence_summary": [
+        {
+          "task_id": "b7003092-3e6e-4fac-9867-083cac064f89",
+          "description": "Find JetBlue career openings in New York",
+          "rewards": [
+            1.0,
+            0.0
+          ],
+          "won": false,
+          "action_summary": [
+            "Action format:",
+            "Use JSON inside <action>...</action> with one of:",
+            "<action>",
+            "</action>",
+            "Action format:",
+            "Use JSON inside <action>...</action> with one of:",
+            "<action>",
+            "</action>"
+          ]
+        }
+      ]
+    },
+    {
+      "cluster_id": "43",
+      "cluster_size": 2,
+      "workflow_steps": 4,
+      "has_hardcoded_ref": false,
+      "evidence_task_count": 0,
+      "evidence_ids": [],
+      "skill": "# Skill: find-amtrak-deals\n\n## Workflow\n1. **Navigate to the deals section**: CLICK {\"ref\": \"e45\"}\n   - Done when: The page URL ends with '/deals'\n2. **Enter the specified location**: TYPE {\"ref\": \"e50\"} {\"value\": \"location\"}\n   - Done when: The combobox 'Departure station' shows options including the specified location\n\n## Decision Rules\n- If the page does not contain the deals section, retry the click or navigate to '/deals' directly.\n- If the page does not change after clicking, wait for a few seconds and then check again.\n- If the combobox 'Departure station' does not show options including the specified location, retry typing the location or navigate to the correct location section.\n\n## Output Requirements\n- The page should display Amtrak deals for the specified location",
+      "description": "Navigate to the Amtrak deals section and find deals for a specified location.\nCategory: amtrak-deals\nSource: evidence task 1; evidence task 2; evidence task 3\nVariables: location\nInvariants: user is on the Amtrak website",
+      "evidence_summary": []
+    },
+    {
+      "cluster_id": "421",
+      "cluster_size": 1,
+      "workflow_steps": 2,
+      "has_hardcoded_ref": true,
+      "evidence_task_count": 1,
+      "evidence_ids": [
+        "90557510-32dc-415f-8507-41b050594962"
+      ],
+      "skill": "# Skill: show-coming-soon-amc-artisan-films\n\n## Workflow\n1. **Click the 'AMC Artisan Films' link**: CLICK {ref: e231}\n   - Done when: Page navigates to the correct section\n\n## Decision Rules\n- If the 'AMC Artisan Films' link is not found, the task cannot be completed.\n\n## Output Requirements\n- Page navigates to the 'AMC Artisan Films' section",
+      "description": "Show coming soon AMC Artisan Films\nCategory: show-coming-soon-amc-artisan-films\nSource: 90557510-32dc-415f-8507-41b050594962\nVariables: (none specified)\nInvariants: presence of 'AMC Artisan Films' link",
+      "evidence_summary": [
+        {
+          "task_id": "90557510-32dc-415f-8507-41b050594962",
+          "description": "Show me the coming soon AMC Artisan Films",
+          "rewards": [
+            0.0
+          ],
+          "won": false,
+          "action_summary": [
+            "Action format:",
+            "Use JSON inside <action>...</action> with one of:",
+            "From the page, the \"AMC Artisan Films\" link is present, so clicking it will lead to the correct page with upcoming movies.",
+            "<action>",
+            "</action>"
+          ]
+        }
+      ]
+    },
+    {
+      "cluster_id": "234",
+      "cluster_size": 3,
+      "workflow_steps": 2,
+      "has_hardcoded_ref": false,
+      "evidence_task_count": 2,
+      "evidence_ids": [
+        "632bb279-036c-48e5-b40a-962b2e90d6d1",
+        "d29e8a14-ee66-4330-b282-09cb1955aad0"
+      ],
+      "skill": "# Skill: browse-weekly-ad-list-view\n\n## Workflow\n1. **Navigate to the Weekly Ad section.**: CLICK{'ref': 'e113'}\n   - Done when: The 'Weekly Ad' link is present and accessible.\n\n## Decision Rules\n- If the 'Weekly Ad' link is not present, wait for the page to load or retry the click action.\n\n## Output Requirements\n- Access to the weekly ad in List View for the specified store.",
+      "description": "Navigate to the 'Weekly Ad' section in List View.\nCategory: browse-weekly-ad\nSource: 632bb279-036c-48e5-b40a-962b2e90d6d1; d29e8a14-ee66-4330-b282-09cb1955aad0\nVariables: store_location\nInvariants: The task involves navigating to the 'Weekly Ad' section.",
+      "evidence_summary": [
+        {
+          "task_id": "632bb279-036c-48e5-b40a-962b2e90d6d1",
+          "description": "Browse winter coats featured in the weekly ad and is at least 15% off.",
+          "rewards": [
+            0.0
+          ],
+          "won": false,
+          "action_summary": []
+        },
+        {
+          "task_id": "d29e8a14-ee66-4330-b282-09cb1955aad0",
+          "description": "Browse the weekly ad in List View.",
+          "rewards": [
+            0.0
+          ],
+          "won": false,
+          "action_summary": []
+        }
+      ]
+    },
+    {
+      "cluster_id": "291",
+      "cluster_size": 2,
+      "workflow_steps": 4,
+      "has_hardcoded_ref": true,
+      "evidence_task_count": 1,
+      "evidence_ids": [
+        "a39f20a6-4d31-4f5f-b0ac-be8d548d7fa5"
+      ],
+      "skill": "# Skill: find-hot-deals-within-radius\n\n## Workflow\n1. **Navigate to the Hot Deals section**: CLICK {ref: 'e353'}\n   - Done when: The 'Hot Deals' section is displayed\n2. **Filter deals within 500 miles from the specified location**: ACTION TO BE DETERMINED\n   - Done when: The deals within 500 miles from the specified location are displayed\n\n## Decision Rules\n- If the specified location is not directly supported in the interface, navigate to the location settings and enter the location manually.\n- If the radius filter is not directly available, check for alternative filters such as 'Distance' or 'Search Radius' and use those to apply the 500-mile filter.\n\n## Output Requirements\n- Display of hot deals within 500 miles from the specified location",
+      "description": "Find hot deals within 500 miles from a specified location.\nCategory: find-hot-deals\nSource: a39f20a6-4d31-4f5f-b0ac-be8d548d7fa5\nVariables: location_id\nInvariants: The task is to find hot deals within a 500-mile radius from a specified location.",
+      "evidence_summary": [
+        {
+          "task_id": "a39f20a6-4d31-4f5f-b0ac-be8d548d7fa5",
+          "description": "Show the hot deals within 500 miles from 10001",
+          "rewards": [
+            0.0
+          ],
+          "won": false,
+          "action_summary": []
+        }
+      ]
+    }
+  ]
+}
