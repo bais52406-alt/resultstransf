@@ -240,11 +240,33 @@
     "snapshot_evidence_correct_steps_proxy": "sum of saved task rewards for description Source UUIDs available in the snapshot; latest trajectory proxy, not original skill-generation evidence",
     "workflow_steps": "numbered or bulleted top-level-looking lines in Workflow section; heuristic",
     "hardcoded_ref": "ref=eN, [eN], or explicit action/element followed by eN in Workflow/Decision Rules",
-    "duplicate_wandb_rounds": "latest record timestamp wins, consistent with resumed rollout files"
+    "duplicate_wandb_rounds": "latest record timestamp wins, consistent with resumed rollout files",
+    "training_metrics": "train/* are optimization logs; rollout/solver/* are rollout summaries; latest W&B timestamp wins per rollout ID."
   },
   "missing_fields": {
     "extractor_group_variance": "blank: saved sample rewards are normalized; raw candidate rewards can include format/language penalties and do not have reliably recoverable complete grouping",
-    "evidence": "description Source UUIDs are proxies; absent IDs or tasks without saved rewards cannot recover original skill-generation evidence"
+    "evidence": "description Source UUIDs are proxies; absent IDs or tasks without saved rewards cannot recover original skill-generation evidence",
+    "optimization_log_rounds": [
+      0,
+      130
+    ],
+    "solver_count_rounds": [
+      0,
+      2,
+      4,
+      79,
+      80,
+      81,
+      82,
+      83,
+      130,
+      147,
+      148,
+      149,
+      196,
+      197
+    ],
+    "solver_count_explanation": "Blank may mean no solver samples in a logged rollout or the rollout log was unavailable; it is not necessarily zero."
   },
   "latest_bank": "duplicate of 199.json",
   "read_failures": [],
