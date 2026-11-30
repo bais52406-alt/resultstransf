@@ -241,10 +241,21 @@
     "workflow_steps": "numbered or bulleted top-level-looking lines in Workflow section; heuristic",
     "hardcoded_ref": "ref=eN, [eN], or explicit action/element followed by eN in Workflow/Decision Rules",
     "duplicate_wandb_rounds": "latest record timestamp wins, consistent with resumed rollout files",
-    "training_metrics": "train/* are optimization logs; rollout/solver/* are rollout summaries; latest W&B timestamp wins per rollout ID."
+    "training_metrics": "train/* are optimization logs; rollout/solver/* are rollout summaries; latest W&B timestamp wins per rollout ID.",
+    "variance_diagnostics": {
+      "extractor_group_variance_mean": "mean of population variance sum((raw_training_reward-mean)^2)/8 over reconstructed complete candidate blocks indexed 0..7, same evidence/validation IDs, and normalized weighted rewards consistent with raw rewards",
+      "extractor_zero_variance_group_fraction": "count of complete candidate blocks with population variance < 1e-15 divided by complete candidate blocks",
+      "extractor_valid_groups": "number of complete verified 8-candidate blocks; extractor_incomplete_groups counts excluded blocks",
+      "solver_raw_group_variance_mean": "mean population variance of raw_step_reward within each update task and step_index, for groups with size >1, full saved group size, and normalized reward consistent with raw rewards",
+      "solver_zero_variance_group_fraction": "count of verified multi-sample solver step groups with variance < 1e-15 divided by verified multi-sample groups; singletons counted separately because code applies singleton fallback",
+      "solver_nonzero_advantage_sample_fraction_proxy": "fraction of retained solver samples with abs(postprocessed weighted reward)>1e-8; a sample-level GRPO advantage proxy, not observed parameter update or token-level measurement",
+      "solver_nonzero_advantage_active_loss_sample_fraction_proxy": "same proxy restricted to saved samples with at least one nonzero loss_mask token; no PPO clipping or later dynamic batch filtering accounted for",
+      "group_boundaries": "candidate indices reset at task boundaries, followed by solver samples. Candidate block must include indices 0..7. Solver group size and normalization are checked. Missing whole blocks or filtered samples can make coverage incomplete.",
+      "numerical_zero": "variance < 1e-15; advantage proxy abs(reward)>1e-8; counts and exclusions are included in CSV"
+    }
   },
   "missing_fields": {
-    "extractor_group_variance": "blank: saved sample rewards are normalized; raw candidate rewards can include format/language penalties and do not have reliably recoverable complete grouping",
+    "extractor_group_variance": "Blank if no complete, verified 8-candidate block; see extractor_valid_groups and extractor_incomplete_groups.",
     "evidence": "description Source UUIDs are proxies; absent IDs or tasks without saved rewards cannot recover original skill-generation evidence",
     "optimization_log_rounds": [
       0,
@@ -266,7 +277,8 @@
       196,
       197
     ],
-    "solver_count_explanation": "Blank may mean no solver samples in a logged rollout or the rollout log was unavailable; it is not necessarily zero."
+    "solver_count_explanation": "Blank may mean no solver samples in a logged rollout or the rollout log was unavailable; it is not necessarily zero.",
+    "solver_group_variance": "Blank if no complete verified multi-sample solver step group; singleton and incomplete groups are reported separately."
   },
   "latest_bank": "duplicate of 199.json",
   "read_failures": [],
@@ -663,5 +675,6 @@
         }
       ]
     }
-  ]
+  ],
+  "variance_extraction_failures": []
 }
